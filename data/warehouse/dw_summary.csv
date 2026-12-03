@@ -1,0 +1,6 @@
+tabel,jumlah_baris
+Fact_Sales,1003701
+Dim_Date,739
+Dim_Customer,5854
+Dim_Product,4904
+Dim_Country,43

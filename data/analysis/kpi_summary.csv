@@ -1,0 +1,8 @@
+kode,kpi,nilai,satuan,catatan
+KPI-FIN-01,"Pertumbuhan pendapatan bulanan (MoM), bulan penuh terakhir",31.6,%,bulan 2011-11
+KPI-FIN-02,Average Order Value (semua penjualan),497.41,GBP,
+KPI-CUS-01,Repeat Purchase Rate,72.3,%,
+KPI-CUS-02,Churn Rate (> 90 hari),50.7,%,lihat churn_sensitivity.csv
+KPI-CUS-03,Kontribusi Champions terhadap total pendapatan,59.5,%,
+EXTRA-LTV,Customer Lifetime Value,3951.38,GBP,AOV x frekuensi/tahun x lifespan
+EXTRA-RET,Retensi tahunan,63.4,%,
