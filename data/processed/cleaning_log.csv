@@ -1,8 +1,0 @@
-langkah,baris_tersisa
-Data mentah,1067371
-Standarisasi tipe dan teks,1067371
-Pisahkan pembatalan (disimpan terpisah),1047877
-Buang UnitPrice <= 0 dan Quantity <= 0,1041670
-Buang StockCode non-produk,1037370
-Hapus duplikat penuh,1003701
-Dengan CustomerID (untuk analisis pelanggan),776844
